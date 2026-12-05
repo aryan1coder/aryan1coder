@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/aryan-hero.svg" alt="Aryan Saxena | Full-Stack Developer and AI Builder" width="100%" />
+  <img src="aryan-hero.svg" alt="Aryan Saxena | Full-Stack Developer and AI Builder" width="100%" />
 
   <p>
     <a href="https://www.linkedin.com/in/aryansaxena1009">
@@ -87,7 +87,7 @@ I'm **Aryan Saxena**, an independent full-stack developer and AI builder from **
 </div>
 
 <div align="center">
-  <img src="assets/aryan-footer.svg" alt="Build with intention. Ship with care." width="100%" />
+  <img src="aryan-footer.svg" alt="Build with intention. Ship with care." width="100%" />
 </div>
 
 <p align="center">
