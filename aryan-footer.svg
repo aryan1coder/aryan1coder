@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="title">
+  <title id="title">Build with intention. Ship with care.</title>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#C77B9B"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 22H1160" stroke="url(#line)" stroke-width="1.5"/>
+  <text x="600" y="68" fill="#E5B5C7" font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle" letter-spacing="4">BUILD WITH INTENTION. SHIP WITH CARE.</text>
+</svg>
