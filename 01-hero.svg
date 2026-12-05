@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title desc">
+<title id="title">Aryan Saxena — Developer</title>
+<desc id="desc">Ice blue and midnight black developer identity banner.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050A12"/><stop offset=".58" stop-color="#0A1422"/><stop offset="1" stop-color="#101E30"/></linearGradient>
+ <linearGradient id="ice" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67E8F9"/><stop offset=".52" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#38BDF8" stop-opacity=".22"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#BAE6FD" stroke-opacity=".045" stroke-width="1"/></pattern>
+ <style>
+ .sans{font-family:Inter,Segoe UI,Arial,sans-serif} .mono{font-family:Consolas,Menlo,monospace}
+ .white{fill:#F0F9FF} .muted{fill:#9FB3C8} .ice{fill:#7DD3FC}
+ .line{stroke:#7DD3FC;stroke-opacity:.24} .panel{fill:#0A1523;stroke:#23445F;stroke-width:1.5}
+ .chip{fill:#10283B;stroke:#2B6689;stroke-width:1}
+ </style>
+</defs>
+<rect width="1200" height="290" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="290" rx="26" fill="url(#grid)"/>
+<circle cx="1070" cy="45" r="260" fill="url(#glow)"/>
+<rect x="2" y="2" width="1196" height="286" rx="24" fill="none" stroke="#7DD3FC" stroke-opacity=".2" stroke-width="2"/>
+
+<text x="68" y="54" class="mono ice" font-size="14" font-weight="700" letter-spacing="4">INDEPENDENT BUILDER  /  INDIA</text>
+<text x="64" y="150" class="sans white" font-size="88" font-weight="850" letter-spacing="-4">ARYAN SAXENA<tspan fill="url(#ice)">.</tspan></text>
+<text x="70" y="198" class="sans" fill="#D8EAF7" font-size="24" letter-spacing="1.5">FULL-STACK DEVELOPER  •  AI BUILDER  •  PRODUCT THINKER</text>
+<text x="70" y="239" class="mono muted" font-size="15" letter-spacing="2">I TURN IDEAS INTO USEFUL DIGITAL PRODUCTS.</text>
+<g transform="translate(930 76)">
+ <circle cx="92" cy="92" r="82" fill="none" stroke="#7DD3FC" stroke-opacity=".28" stroke-width="2"/>
+ <circle cx="92" cy="92" r="58" fill="none" stroke="#7DD3FC" stroke-opacity=".35" stroke-width="1.5"/>
+ <path d="M10 92H174M92 10V174M34 34L150 150M150 34L34 150" stroke="#7DD3FC" stroke-opacity=".2"/>
+ <circle cx="92" cy="10" r="5" fill="#67E8F9"/><circle cx="174" cy="92" r="4" fill="#38BDF8"/>
+ <text x="92" y="101" text-anchor="middle" class="mono ice" font-size="28" font-weight="700">&lt;/&gt;</text>
+</g>
+
+</svg>
